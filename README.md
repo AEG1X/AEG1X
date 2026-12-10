@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.epita.fr"><img src="assets/epita-fr.png" alt="EPITA" height="60" /></a>
+  <a href="https://www.epita.fr"><img src="epita-fr.png" alt="EPITA" height="60" /></a>
 </p>
 
 ---
